@@ -1,4 +1,6 @@
 # chessk.o
 CHESS, CHESS AND CHESS
 
-make to cloude
+Um xadrez.....COM COMBOS?
+
+jogo feito com ajuda do cloude IA
