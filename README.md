@@ -3,7 +3,7 @@
 **CHESS, CHESS AND CHESS.**
 
 Um jogo de xadrez... mas e se tivesse **COMBOS?!**
-
+https://ghoststorymka.github.io/chessk.o/
 O `chessk.o` é um projeto que mistura o clássico xadrez com uma ideia um pouco diferente. Porque, aparentemente, jogar xadrez normalmente não era suficiente.
 
 ##  Sobre o projeto
